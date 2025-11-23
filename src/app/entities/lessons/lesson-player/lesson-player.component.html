@@ -1,0 +1,11 @@
+<div class="bg-white rounded-lg shadow-md p-4 rtl:text-right">
+  <h3 class="text-xl font-bold text-gray-800 mb-2">{{ lesson.title }}</h3>
+  <p class="text-gray-600 text-sm mb-4">{{ lesson.description }}</p>
+  @if (lesson.videoUrl) {
+    <video controls class="w-full h-64 mb-4">
+      <source [src]="lesson.videoUrl" type="video/mp4" />
+      متصفحك لا يدعم تشغيل الفيديو.
+    </video>
+  }
+  <span class="bg-primary-100 text-primary-700 px-3 py-1 rounded">مدة الدرس: {{ lesson.duration }} دقيقة</span>
+</div>
